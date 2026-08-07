@@ -260,6 +260,28 @@ body {
   }
 }
 
+/* ─── Article code highlighting tokens ──────────────────── */
+.tok-tag,
+.tok-prop {
+  color: #c4b5fd;
+}
+.tok-attr {
+  color: #fbbf6d;
+}
+.tok-str {
+  color: #86efac;
+}
+.tok-kw {
+  color: #7dd3fc;
+}
+.tok-comment {
+  color: #5b5b72;
+  font-style: italic;
+}
+.tok-punc {
+  color: #7d7d94;
+}
+
 /* ─── Hero photo spinning ring ──────────────────────────── */
 .hero-photo-ring {
   background: conic-gradient(

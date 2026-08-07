@@ -1,9 +1,12 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { useRouter, usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { gsap } from "@/lib/gsap";
 import { cn } from "@/lib/utils";
+import { articles } from "@/data/articles";
+import ArticlesDropdown from "@/components/layout/ArticlesDropdown";
 
 const navLinks = [
   { label: "About", href: "#about" },
@@ -17,6 +20,9 @@ export default function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const headerRef = useRef<HTMLElement>(null);
+  const router = useRouter();
+  const pathname = usePathname();
+  const onHome = pathname === "/";
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 60);
@@ -39,10 +45,24 @@ export default function Header() {
   ) => {
     e.preventDefault();
     setMenuOpen(false);
+    if (!onHome) {
+      router.push(`/${href}`);
+      return;
+    }
     const target = document.querySelector(href);
     if (target) {
       target.scrollIntoView({ behavior: "smooth" });
     }
+  };
+
+  const handleLogoClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    e.preventDefault();
+    setMenuOpen(false);
+    if (!onHome) {
+      router.push("/");
+      return;
+    }
+    window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   return (
@@ -60,11 +80,8 @@ export default function Header() {
         <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
           {/* Logo */}
           <a
-            href="#"
-            onClick={(e) => {
-              e.preventDefault();
-              window.scrollTo({ top: 0, behavior: "smooth" });
-            }}
+            href="/"
+            onClick={handleLogoClick}
             className="font-display font-bold text-xl tracking-tight"
           >
             <span className="text-white">MM</span>
@@ -73,7 +90,19 @@ export default function Header() {
 
           {/* Desktop nav */}
           <nav className="hidden md:flex items-center gap-8">
-            {navLinks.map((link) => (
+            {navLinks.slice(0, 4).map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                onClick={(e) => handleNavClick(e, link.href)}
+                className="text-text-secondary text-sm font-medium hover:text-white transition-colors duration-300 relative group"
+              >
+                {link.label}
+                <span className="absolute -bottom-0.5 left-0 w-0 h-px bg-accent group-hover:w-full transition-all duration-300" />
+              </a>
+            ))}
+            <ArticlesDropdown />
+            {navLinks.slice(4).map((link) => (
               <a
                 key={link.href}
                 href={link.href}
@@ -148,11 +177,34 @@ export default function Header() {
                 {link.label}
               </motion.a>
             ))}
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: navLinks.length * 0.07 + 0.1 }}
+              className="flex flex-col items-center gap-3 border-t border-border pt-6"
+              dir="rtl"
+            >
+              <p className="text-xs font-semibold uppercase tracking-widest text-text-muted">
+                المقالات
+              </p>
+              {articles.map((article) => (
+                <a
+                  key={article.slug}
+                  href={`/articles/${article.slug}`}
+                  onClick={() => setMenuOpen(false)}
+                  className="text-lg font-semibold text-text-secondary hover:text-accent transition-colors duration-300"
+                >
+                  {article.emoji} {article.arabicTitle}
+                </a>
+              ))}
+            </motion.div>
+
             <motion.a
               href="#contact"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: navLinks.length * 0.07 + 0.1 }}
+              transition={{ delay: (navLinks.length + 1) * 0.07 + 0.1 }}
               onClick={(e) => handleNavClick(e, "#contact")}
               className="mt-4 px-8 py-3 rounded-full bg-accent text-white font-semibold text-lg"
             >
