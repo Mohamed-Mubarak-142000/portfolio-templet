@@ -113,15 +113,17 @@ export default function Projects() {
                         Live
                       </a>
                     )}
-                    <a
-                      href={project.githubUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex items-center gap-2 px-4 py-2 rounded-full border border-white/20 text-white text-xs font-semibold hover:border-white/50 transition-colors duration-300"
-                    >
-                      <GithubIcon width={12} height={12} />
-                      GitHub
-                    </a>
+                    {project.githubUrl && (
+                      <a
+                        href={project.githubUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center gap-2 px-4 py-2 rounded-full border border-white/20 text-white text-xs font-semibold hover:border-white/50 transition-colors duration-300"
+                      >
+                        <GithubIcon width={12} height={12} />
+                        GitHub
+                      </a>
+                    )}
                     {project.backendUrl && (
                       <a
                         href={project.backendUrl}

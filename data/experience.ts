@@ -13,23 +13,56 @@ export interface Experience {
 export const experiences: Experience[] = [
   {
     id: 1,
-    role: "Front-End Developer",
-    company: "Innovatek",
+    role: "Frontend Engineer",
+    company: "Tech Flow | Software & Digital Solutions",
     type: "Full-Time",
-    period: "April 2024 — Present",
-    location: "Remote",
+    period: "July 2026 — Present",
+    location: "Amsterdam, Netherlands · Remote",
     description:
-      "Working remotely on a kiosk-based donation system. Responsible for both the end-user kiosk interface and a full Back Office dashboard that empowers content managers to control kiosk UI in real time.",
+      "Delivering production SaaS platforms for international clients — from a multi-language matchmaking platform and its admin/agent dashboards to an events-booking product and a full-stack SEO content management system.",
     highlights: [
-      "Built a Back Office dashboard to manage and configure kiosk content dynamically",
-      "Designed and implemented a flexible drag-and-drop UI builder tool for non-technical staff",
-      "Developed a library of reusable React + TypeScript components used across the platform",
-      "Built interactive charts and advanced sortable/filterable data tables for reporting",
+      "Built core service pages for Zefaaf, a 13+ language Islamic matchmaking platform (Next.js 15, React 19, Tailwind CSS 4, next-intl) with full Arabic RTL support, SEO structured data, and Framer Motion animations",
+      "Developed the Zefaf Admin & Agent Dashboard (React, Vite, TanStack Query, Zustand) covering VIP management, payments, identity verification, marriage-request workflows, Mapbox location tools, and Recharts reporting",
+      "Built Rewaq, an events discovery & booking platform (Next.js, next-intl, Framer Motion, GSAP) with shadcn UI, React Hook Form, and Zod validation",
+      "Delivered a full-stack SEO Dashboard (Node.js, Express, PostgreSQL, Prisma + React/Vite) with a multi-language blog approval workflow, role-based access control, JWT auth, and Cloudinary image management",
     ],
     current: true,
   },
   {
     id: 2,
+    role: "Frontend Web Developer — React.js",
+    company: "Innovatek",
+    type: "Full-Time",
+    period: "April 2024 — Present",
+    location: "Dubai, UAE · Remote",
+    description:
+      "Built CAFM Admin, an enterprise facility-management panel for commercial properties, and contributed to Ana Coins, an e-commerce platform for rare coins in the UAE market.",
+    highlights: [
+      "Built CAFM Admin (React 19, TypeScript, Mantine UI, Feature-Sliced Design) — a bilingual EN/AR RTL panel for managing properties, work orders, maintenance complaints, inspections, and PPM plans with permission-based access control",
+      "Integrated a .NET backend via REST (Axios) and GraphQL, using TanStack Query for server state and Zustand for client state",
+      "Implemented server-side data grids, dynamic date filtering, audit logging, file uploads, and theme-aware light/dark mode",
+      "Built the customer-facing app for Ana Coins — authentication with OTP verification, product catalog with pagination and filtering, wishlist/cart persistence, and Google Maps delivery-address selection",
+    ],
+    current: false,
+  },
+  {
+    id: 3,
+    role: "Freelance Front-End / Full-Stack Developer",
+    company: "Freelancer.com",
+    type: "Freelance",
+    period: "Ongoing",
+    location: "Remote",
+    description:
+      "Delivered web development solutions for international clients on Freelancer.com using Firebase, JavaScript, Node.js, and PHP — maintaining a 5.0 rating.",
+    highlights: [
+      "Completed production-ready projects across modern JavaScript, Node.js, PHP, and Firebase stacks",
+      "Collaborated directly with clients to gather requirements and ship within deadlines",
+      "Earned a 5.0 rating for technical quality, professionalism, and reliability",
+    ],
+    current: false,
+  },
+  {
+    id: 4,
     role: "Front-End Intern",
     company: "CodeAlpha",
     type: "Internship",
@@ -42,15 +75,15 @@ export const experiences: Experience[] = [
       "Collaborated with the team through Git-based version control workflows",
       "Participated in code reviews and integrated feedback to improve code quality",
     ],
-    current: true,
+    current: false,
   },
   {
-    id: 3,
+    id: 5,
     role: "Front-End Intern",
     company: "GamifierSA",
     type: "Internship",
     period: "May 2024",
-    location: "Remote — Riyadh, Saudi Arabia",
+    location: "Riyadh, Saudi Arabia · Remote",
     description:
       "Short-term remote internship with a Saudi-based gamification startup. Contributed to frontend tasks and gained exposure to product-oriented development in an international remote environment.",
     highlights: [
@@ -60,7 +93,7 @@ export const experiences: Experience[] = [
     current: false,
   },
   {
-    id: 4,
+    id: 6,
     role: "Full Stack MERN — Evening Track",
     company: "ITI Scholarship",
     type: "Education",
@@ -75,7 +108,7 @@ export const experiences: Experience[] = [
     current: false,
   },
   {
-    id: 5,
+    id: 7,
     role: "Front-End Development Track",
     company: "ITI Scholarship",
     type: "Education",
@@ -90,14 +123,14 @@ export const experiences: Experience[] = [
     current: false,
   },
   {
-    id: 6,
+    id: 8,
     role: "B.Sc. Computers & Information",
-    company: "Menoufia University",
+    company: "Al-Manoufia University",
     type: "Education",
     period: "2022 — 2023",
-    location: "Menoufia, Egypt",
+    location: "Egypt",
     description:
-      "Bachelor's degree in Computers and Information from Menoufia University, providing a solid grounding in computer science principles, algorithms, and software engineering.",
+      "Bachelor's degree in Computers and Information from Al-Manoufia University, providing a solid grounding in computer science principles, algorithms, and software engineering.",
     highlights: [
       "Studied data structures, algorithms, databases, and software engineering",
       "Applied academic knowledge to practical web development projects",

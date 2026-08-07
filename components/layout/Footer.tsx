@@ -5,15 +5,19 @@ import MagneticButton from "@/components/animations/MagneticButton";
 const socialLinks = [
   {
     icon: GithubIcon,
-    href: "https://github.com/MohamedMubarak14M",
+    href: "https://github.com/Mohamed-Mubarak-142000",
     label: "GitHub",
   },
   {
     icon: LinkedinIcon,
-    href: "https://linkedin.com/in/mohamedmubarak",
+    href: "https://www.linkedin.com/in/mohamed-mubarak-142317215",
     label: "LinkedIn",
   },
-  { icon: Mail, href: "mailto:mohamedmubarak14m@gmail.com", label: "Email" },
+  {
+    icon: Mail,
+    href: "mailto:mohamedmubarak142000m@gmail.com",
+    label: "Email",
+  },
 ];
 
 export default function Footer() {
@@ -26,7 +30,7 @@ export default function Footer() {
             Mohamed Mubarak<span className="text-accent">.</span>
           </p>
           <p className="text-text-muted text-sm">
-            Front-End Developer · React · TypeScript · Next.js
+            Frontend Engineer · React · TypeScript · Next.js
           </p>
         </div>
 

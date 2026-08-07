@@ -165,7 +165,7 @@ export default function Hero() {
           {...fu(0.28)}
           className="font-sans text-[10px] sm:text-xs tracking-[0.32em] text-accent uppercase font-semibold"
         >
-          React JS · TypeScript · Next.js Developer
+          React.js · Next.js · TypeScript Engineer
         </motion.p>
 
         {/* ④ Name + Photo inline */}
@@ -222,8 +222,11 @@ export default function Hero() {
           {...fu(0.8)}
           className="max-w-[38rem] text-text-secondary text-sm sm:text-base leading-relaxed"
         >
-          Building scalable front-end systems at{" "}
-          <span className="text-white font-semibold">Innovatek</span>.{" "}
+          Building scalable SaaS platforms at{" "}
+          <span className="text-white font-semibold">
+            Tech Flow | Software &amp; Digital Solutions
+          </span>
+          .{" "}
           Specialised in React, TypeScript &amp; Next.js — turning complex
           requirements into{" "}
           <span className="text-accent font-medium">
@@ -292,7 +295,7 @@ export default function Hero() {
         {/* ⑧ Social links */}
         <motion.div {...fu(1.1)} className="flex items-center gap-5 mt-1">
           <a
-            href="https://github.com/MohamedMubarak14M"
+            href="https://github.com/Mohamed-Mubarak-142000"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"
@@ -302,7 +305,7 @@ export default function Hero() {
           </a>
           <span className="w-px h-4 bg-border" />
           <a
-            href="https://linkedin.com/in/mohamedmubarak"
+            href="https://www.linkedin.com/in/mohamed-mubarak-142317215"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn"

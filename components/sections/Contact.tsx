@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Send, Check, Mail, MapPin } from "lucide-react";
+import { Send, Check, Mail, MapPin, Phone } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "@/components/icons/SocialIcons";
 import ScrollReveal from "@/components/animations/ScrollReveal";
 
@@ -12,13 +12,19 @@ const contactInfo = [
   {
     icon: Mail,
     label: "Email",
-    value: "mohamedmubarak14m@gmail.com",
-    href: "mailto:mohamedmubarak14m@gmail.com",
+    value: "mohamedmubarak142000m@gmail.com",
+    href: "mailto:mohamedmubarak142000m@gmail.com",
+  },
+  {
+    icon: Phone,
+    label: "Phone",
+    value: "+20 010 5086 7135",
+    href: "tel:+20-01050867135",
   },
   {
     icon: MapPin,
     label: "Location",
-    value: "New Cairo, Egypt",
+    value: "Cairo, Egypt",
     href: null,
   },
 ];
@@ -26,12 +32,12 @@ const contactInfo = [
 const socials = [
   {
     icon: GithubIcon,
-    href: "https://github.com/MohamedMubarak14M",
+    href: "https://github.com/Mohamed-Mubarak-142000",
     label: "GitHub",
   },
   {
     icon: LinkedinIcon,
-    href: "https://linkedin.com/in/mohamedmubarak",
+    href: "https://www.linkedin.com/in/mohamed-mubarak-142317215",
     label: "LinkedIn",
   },
 ];

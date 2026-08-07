@@ -8,7 +8,7 @@ import ScrollReveal from "@/components/animations/ScrollReveal";
 const stats = [
   { value: "2+", label: "Years Experience" },
   { value: "5+", label: "Projects Delivered" },
-  { value: "3", label: "Companies" },
+  { value: "4", label: "Companies" },
   { value: "ITI", label: "Scholarship Holder" },
 ];
 
@@ -77,18 +77,24 @@ export default function About() {
 
             <ScrollReveal delay={0.1}>
               <p className="text-text-secondary text-base md:text-lg leading-relaxed mb-6">
-                I&apos;m a Front-End Developer at{" "}
-                <span className="text-white font-semibold">Innovatek</span>,
-                where I build and maintain a kiosk-based donation system &mdash;
-                including a Back Office dashboard and a flexible UI builder
-                tool. I specialise in React, TypeScript, and Next.js, with solid
-                experience in state management and REST API integration.
+                I&apos;m a Frontend Engineer at{" "}
+                <span className="text-white font-semibold">
+                  Tech Flow | Software &amp; Digital Solutions
+                </span>
+                ,
+                where I build production SaaS platforms &mdash; from a
+                multi-language matchmaking platform and its admin dashboards
+                to an events-booking product and a full-stack SEO content
+                management system. Previously at Innovatek, I built enterprise
+                facility-management (CAFM) and e-commerce systems. I
+                specialise in React, TypeScript, and Next.js, with solid
+                experience in state management and REST/GraphQL integration.
               </p>
             </ScrollReveal>
 
             <ScrollReveal delay={0.15}>
               <p className="text-text-secondary text-base md:text-lg leading-relaxed mb-10">
-                I studied Computer Science at Menoufia University and hold two
+                I studied Computer Science at Al-Manoufia University and hold two
                 ITI scholarships &mdash; one in Full Stack MERN and one in
                 Front-End development &mdash; which gave me a strong foundation
                 in modern web engineering practices.
@@ -100,8 +106,11 @@ export default function About() {
                 <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
                 <span className="text-text-secondary text-sm font-medium">
                   Currently at{" "}
-                  <span className="text-white font-semibold">Innovatek</span> ·
-                  New Cairo, Egypt
+                  <span className="text-white font-semibold">
+                    Tech Flow | Software &amp; Digital Solutions
+                  </span>{" "}
+                  ·
+                  Cairo, Egypt
                 </span>
               </div>
             </ScrollReveal>

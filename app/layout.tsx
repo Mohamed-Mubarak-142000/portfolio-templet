@@ -20,11 +20,11 @@ export const metadata: Metadata = {
     icon: "/me.png",
     apple: "/me.png",
   },
-  title: "Mohamed Mubarak — Front-End Developer",
+  title: "Mohamed Mubarak — Frontend Engineer",
   description:
-    "Front-End Developer specialised in React JS, TypeScript, and Next.js. Currently at Innovatek building scalable kiosk and dashboard products.",
+    "Frontend Engineer specialised in React.js, Next.js, and TypeScript. Currently at Tech Flow | Software & Digital Solutions building scalable, multi-language SaaS platforms.",
   keywords: [
-    "Front-End Developer",
+    "Frontend Engineer",
     "React Developer",
     "Next.js Developer",
     "TypeScript",
@@ -35,9 +35,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Mohamed Mubarak" }],
   openGraph: {
-    title: "Mohamed Mubarak — Front-End Developer",
+    title: "Mohamed Mubarak — Frontend Engineer",
     description:
-      "Specialised in React JS, TypeScript & Next.js. Building fast, accessible digital products.",
+      "Specialised in React.js, TypeScript & Next.js. Building fast, accessible digital products.",
     type: "website",
   },
 };
