@@ -211,4 +211,277 @@ export const projects: Project[] = [
     category: "Open Source",
     featured: false,
   },
+  {
+    id: 15,
+    number: "15",
+    title: "Body Signature",
+    description:
+      "Wellness and fitness brand website presenting membership plans, coaching services, and programs with a modern, bilingual (Arabic/English) design.",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS"],
+    liveUrl: "https://body-signature-website.vercel.app",
+    githubUrl: "https://github.com/Mohamed-Mubarak-142000/body-signature-website",
+    image:
+      "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=1200&q=80",
+    category: "Health & Fitness",
+    featured: false,
+  },
+  {
+    id: 16,
+    number: "16",
+    title: "Body Signature Dashboard",
+    description:
+      "Staff administration dashboard for Body Signature — manages members, coaching schedules, and day-to-day gym operations.",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS"],
+    liveUrl: "https://body-signature-dashboard.vercel.app",
+    githubUrl:
+      "https://github.com/Mohamed-Mubarak-142000/body-signature-dashboard",
+    image:
+      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80",
+    category: "Admin Dashboard",
+    featured: false,
+  },
+  {
+    id: 17,
+    number: "17",
+    title: "Al-Manara",
+    description:
+      "Arabic Islamic knowledge platform (المنارة) offering verified religious content, clear sourcing, and direct access to subject-matter specialists for the community.",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS", "i18n"],
+    liveUrl: "https://eslami-platform.vercel.app",
+    githubUrl: "https://github.com/Mohamed-Mubarak-142000/eslami-platform",
+    image:
+      "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=1200&q=80",
+    category: "Islamic Platform",
+    featured: false,
+  },
+  {
+    id: 18,
+    number: "18",
+    title: "Craftier Perfume",
+    description:
+      "Elegant e-commerce storefront for a perfume brand, showcasing fragrance collections with a luxurious, Arabic-first shopping experience.",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS"],
+    liveUrl: "https://bran-perfume.vercel.app",
+    githubUrl: "https://github.com/Mohamed-Mubarak-142000/perfume-bran",
+    image:
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?w=1200&q=80",
+    category: "E-Commerce",
+    featured: false,
+  },
+  {
+    id: 19,
+    number: "19",
+    title: "Captain Tours",
+    description:
+      "Client-facing site for Captain Tours (كابتن تورز), a Hajj, Umrah, and travel agency — trip packages, tour organization, and flight ticket booking.",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS", "i18n"],
+    liveUrl: "https://kabtin-tourz-client.vercel.app",
+    githubUrl: "https://github.com/Mohamed-Mubarak-142000/kabtin-tourz-client",
+    image:
+      "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1200&q=80",
+    category: "Travel & Tourism",
+    featured: false,
+  },
+  {
+    id: 20,
+    number: "20",
+    title: "Captain Tours Dashboard",
+    description:
+      "Internal admin dashboard for Captain Tours, used to manage trip bookings, packages, and customer requests.",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS"],
+    liveUrl: "https://kabtin-tourz-dashboard.vercel.app",
+    githubUrl:
+      "https://github.com/Mohamed-Mubarak-142000/kabtin-tourz-dashboard",
+    image:
+      "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1200&q=80",
+    category: "Admin Dashboard",
+    featured: false,
+  },
+  {
+    id: 21,
+    number: "21",
+    title: "SmartFlow ERP",
+    description:
+      "Enterprise Resource Planning system prototype covering core business modules for streamlined operations management.",
+    tags: ["Vite", "TypeScript", "React"],
+    liveUrl: "https://enterprise-erp-hidrolic.vercel.app",
+    image:
+      "https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=1200&q=80",
+    category: "Enterprise Software",
+    featured: false,
+  },
+  {
+    id: 22,
+    number: "22",
+    title: "Airbnb Clone",
+    description:
+      "Airbnb-inspired property rental clone with listing browsing, search, and detail pages, built with Next.js and TypeScript.",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS"],
+    liveUrl: "https://airbnb-clone-nine-phi-54.vercel.app",
+    githubUrl: "https://github.com/Mohamed-Mubarak-142000/airbnb-clone",
+    image:
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1200&q=80",
+    category: "Real Estate / Clone",
+    featured: false,
+  },
+  {
+    id: 23,
+    number: "23",
+    title: "Kanban Todo App",
+    description:
+      "Drag-and-drop Kanban-style task board for organizing todos across customizable workflow columns.",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS"],
+    liveUrl: "https://kanban-app-three-gules.vercel.app",
+    githubUrl: "https://github.com/Mohamed-Mubarak-142000/kanban-app",
+    image:
+      "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&q=80",
+    category: "Productivity",
+    featured: false,
+  },
+  {
+    id: 24,
+    number: "24",
+    title: "Amazon Clone (Svelte)",
+    description:
+      "Amazon-inspired e-commerce clone built with Svelte and Vite to explore product listing, cart, and checkout flows outside the React ecosystem.",
+    tags: ["Svelte", "Vite", "TypeScript"],
+    liveUrl: "https://amazone-by-svelte.vercel.app",
+    githubUrl: "https://github.com/Mohamed-Mubarak-142000/amazone-by-svelte",
+    image:
+      "https://images.unsplash.com/photo-1472851294608-062f824d29cc?w=1200&q=80",
+    category: "E-Commerce",
+    featured: false,
+  },
+  {
+    id: 25,
+    number: "25",
+    title: "Coffee World",
+    description:
+      "Coffee brand web app (عالم القهوة) with an animated homepage, a filterable coffee menu, product detail pages, real-time search, and a shopping cart.",
+    tags: ["React", "Tailwind CSS", "Framer Motion", "JSON Server"],
+    liveUrl: "https://coffie-shop-tau.vercel.app",
+    githubUrl: "https://github.com/Mohamed-Mubarak-142000/coffie--shop",
+    image:
+      "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1200&q=80",
+    category: "Food & Beverage",
+    featured: false,
+  },
+  {
+    id: 26,
+    number: "26",
+    title: "B Chief",
+    description:
+      "Leadership and personal-development website teaching visitors how to become an effective chief/leader.",
+    tags: ["React", "TypeScript", "Tailwind CSS"],
+    liveUrl: "https://b-chief-sigma.vercel.app",
+    githubUrl: "https://github.com/Mohamed-Mubarak-142000/b-chief",
+    image:
+      "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&q=80",
+    category: "Business",
+    featured: false,
+  },
+  {
+    id: 27,
+    number: "27",
+    title: "Task Manager",
+    description:
+      "Task management dashboard for creating, assigning, and tracking tasks across projects.",
+    tags: ["React", "JavaScript"],
+    liveUrl: "https://task-manger-psi.vercel.app",
+    githubUrl: "https://github.com/Mohamed-Mubarak-142000/task-manger",
+    image:
+      "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=1200&q=80",
+    category: "Productivity",
+    featured: false,
+  },
+  {
+    id: 28,
+    number: "28",
+    title: "E-Commerce (Angular)",
+    description:
+      "E-commerce storefront built with Angular to practice component architecture, routing, and state management outside the React ecosystem.",
+    tags: ["Angular", "TypeScript"],
+    liveUrl: "https://e-commerce-using-angular-mauve.vercel.app",
+    githubUrl:
+      "https://github.com/Mohamed-Mubarak-142000/e-commerce-using-angular",
+    image:
+      "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1200&q=80",
+    category: "E-Commerce",
+    featured: false,
+  },
+  {
+    id: 29,
+    number: "29",
+    title: "Meridian",
+    description:
+      "Outdoor furniture e-commerce storefront with seasonal promotions, a product catalog, and a dedicated retailer/dealer program flow.",
+    tags: ["Next.js", "Tailwind CSS", "JavaScript"],
+    liveUrl: "https://meridian-gilt.vercel.app",
+    githubUrl: "https://github.com/Mohamed-Mubarak-142000/meridian",
+    image:
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=1200&q=80",
+    category: "E-Commerce",
+    featured: false,
+  },
+  {
+    id: 30,
+    number: "30",
+    title: "Plants App",
+    description:
+      "Next.js storefront concept for a plants and greenery shop, showcasing product listings with a clean, minimal UI.",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS"],
+    liveUrl: "https://plants-app-opal.vercel.app",
+    githubUrl: "https://github.com/Mohamed-Mubarak-142000/plants-app",
+    image:
+      "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1200&q=80",
+    category: "E-Commerce",
+    featured: false,
+  },
+  {
+    id: 31,
+    number: "31",
+    title: "Loaves System",
+    description:
+      "React and TypeScript prototype for a bakery-style management system covering inventory and order tracking.",
+    tags: ["React", "Vite", "TypeScript"],
+    liveUrl: "https://loaves-system.vercel.app",
+    githubUrl: "https://github.com/Mohamed-Mubarak-142000/loaves-system",
+    image:
+      "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1200&q=80",
+    category: "E-Commerce",
+    featured: false,
+  },
+  {
+    id: 32,
+    number: "32",
+    title: "My Portfolio Links",
+    description:
+      "Personal link-in-bio landing page consolidating portfolio, social, and contact links in one place.",
+    tags: ["React", "Vite", "JavaScript"],
+    liveUrl: "https://my-portofolio-links.vercel.app",
+    githubUrl:
+      "https://github.com/Mohamed-Mubarak-142000/my-portofolio-links",
+    image:
+      "https://images.unsplash.com/photo-1517842645767-c639042777db?w=1200&q=80",
+    category: "Personal",
+    featured: false,
+  },
+  {
+    id: 33,
+    number: "33",
+    title: "Bling Wedding",
+    description:
+      "Wedding planning and invitation showcase site built with TypeScript. Currently not deployed live.",
+    tags: ["TypeScript"],
+    liveUrl: "#",
+    githubUrl: "https://github.com/Mohamed-Mubarak-142000/bling-wendding",
+    image:
+      "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1200&q=80",
+    category: "Wedding & Events",
+    featured: false,
+  },
 ];
+
+export function getProject(id: number): Project | undefined {
+  return projects.find((p) => p.id === id);
+}
