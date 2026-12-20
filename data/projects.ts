@@ -86,7 +86,7 @@ export const projects: Project[] = [
     description:
       "Full-stack e-learning platform with course catalog, student dashboard, and admin controls. React frontend powered by a Node.js & Express REST API with MongoDB.",
     tags: ["React", "Node.js", "Express", "MongoDB", "TypeScript", "JWT"],
-    liveUrl: "#",
+    liveUrl: "https://educational-platform-umber.vercel.app",
     githubUrl: "https://github.com/Mohamed-Mubarak-142000/educational-platform",
     backendUrl:
       "https://github.com/Mohamed-Mubarak-142000/educational-platform-BE",
@@ -174,8 +174,7 @@ export const projects: Project[] = [
     description:
       "High-performance developer portfolio with GSAP animations, smooth Lenis scroll, magnetic buttons, and a custom cursor — built entirely with Next.js 14.",
     tags: ["Next.js 14", "TypeScript", "Tailwind CSS", "GSAP", "Lenis"],
-    liveUrl:
-      "https://portfolio-templet-1o47-4h9yqzepp-142000s-projects.vercel.app/",
+    liveUrl: "https://portfolio-templet-1o47.vercel.app",
     githubUrl: "https://github.com/Mohamed-Mubarak-142000/portfolio-templet",
     image:
       "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=1200&q=80",
@@ -245,8 +244,8 @@ export const projects: Project[] = [
     number: "17",
     title: "Al-Manara",
     description:
-      "Arabic Islamic knowledge platform (المنارة) offering verified religious content, clear sourcing, and direct access to subject-matter specialists for the community.",
-    tags: ["Next.js", "TypeScript", "Tailwind CSS", "i18n"],
+      "Arabic Islamic platform (المنارة) with a page-by-page mushaf with tafsir and tajweed colours, hundreds of reciters and live radio, prayer times, hadith, khatma and memorization plans, and a gamified Quran garden for children.",
+    tags: ["Next.js 16", "React 19", "TypeScript", "Supabase", "Tailwind CSS", "GSAP"],
     liveUrl: "https://eslami-platform.vercel.app",
     githubUrl: "https://github.com/Mohamed-Mubarak-142000/eslami-platform",
     image:
@@ -288,7 +287,7 @@ export const projects: Project[] = [
     title: "Captain Tours Dashboard",
     description:
       "Internal admin dashboard for Captain Tours, used to manage trip bookings, packages, and customer requests.",
-    tags: ["Next.js", "TypeScript", "Tailwind CSS"],
+    tags: ["React", "Vite", "TypeScript", "Mapbox", "React Hook Form", "Zod"],
     liveUrl: "https://kabtin-tourz-dashboard.vercel.app",
     githubUrl:
       "https://github.com/Mohamed-Mubarak-142000/kabtin-tourz-dashboard",
@@ -478,6 +477,207 @@ export const projects: Project[] = [
     image:
       "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1200&q=80",
     category: "Wedding & Events",
+    featured: false,
+  },
+  {
+    id: 34,
+    number: "34",
+    title: "Al-Manara Mobile App",
+    description:
+      "iOS and Android companion to Al-Manara: the mushaf with tafsir, adhan and prayer notifications, qibla, offline audio downloads, home-screen widgets, khatma and memorization plans, and a children's section, sharing one Supabase backend with the website.",
+    tags: [
+      "Expo",
+      "React Native",
+      "TypeScript",
+      "Supabase",
+      "Reanimated",
+      "Sentry",
+    ],
+    liveUrl: "#",
+    githubUrl: "https://github.com/Mohamed-Mubarak-142000/al-manara-mobile",
+    image:
+      "https://images.unsplash.com/photo-1564769625905-50e93615e769?w=1200&q=80",
+    category: "Mobile App",
+    featured: false,
+  },
+  {
+    id: 35,
+    number: "35",
+    title: "Fatrina Marketplace App",
+    description:
+      "Arabic multi-store marketplace app (فاترينة) for customers and store owners: browsing, a separate cart per store, cash on delivery, order tracking and reviews, plus a full seller desk for products, orders, customers and analytics.",
+    tags: [
+      "Expo",
+      "React Native",
+      "NestJS",
+      "MongoDB",
+      "TanStack Query",
+      "Zustand",
+    ],
+    liveUrl: "#",
+    githubUrl: "https://github.com/Mohamed-Mubarak-142000/brandak-app",
+    backendUrl: "https://github.com/Mohamed-Mubarak-142000/brandak-backend",
+    image:
+      "https://images.unsplash.com/photo-1556742111-a301076d9d18?w=1200&q=80",
+    category: "Mobile App",
+    featured: false,
+  },
+  {
+    id: 36,
+    number: "36",
+    title: "Fatrina Website",
+    description:
+      "Public, SEO-focused website for the Fatrina marketplace, where visitors browse every store and product, then continue to the app through deep links to order. Server-rendered and built for Cloudflare Workers.",
+    tags: [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS 4",
+      "Cloudflare Workers",
+    ],
+    liveUrl: "#",
+    githubUrl: "https://github.com/Mohamed-Mubarak-142000/brandak-website",
+    backendUrl: "https://github.com/Mohamed-Mubarak-142000/brandak-backend",
+    image:
+      "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200&q=80",
+    category: "E-Commerce",
+    featured: false,
+  },
+  {
+    id: 37,
+    number: "37",
+    title: "Fatrina Admin Dashboard",
+    description:
+      "Operations desk for the Fatrina marketplace: payment-receipt review, store approvals, orders, returns, support tickets and buyer protection, ads, and commissions. Arabic-first, with tokens kept in httpOnly cookies behind a server proxy.",
+    tags: [
+      "Next.js 16",
+      "TypeScript",
+      "TanStack Table",
+      "Radix UI",
+      "React Hook Form",
+      "Zod",
+    ],
+    liveUrl: "https://brandak-dashboard.vercel.app",
+    githubUrl: "https://github.com/Mohamed-Mubarak-142000/brandak-dashboard",
+    backendUrl: "https://github.com/Mohamed-Mubarak-142000/brandak-backend",
+    image:
+      "https://images.unsplash.com/photo-1543286386-713bdd548da4?w=1200&q=80",
+    category: "Admin Dashboard",
+    featured: false,
+  },
+  {
+    id: 38,
+    number: "38",
+    title: "ArkanCo Operations Portal",
+    description:
+      "Employee and customer portal for a Saudi retail company covering orders, deliveries with live driver tracking, warranties and claims, purchasing, returns, approvals, KPIs and real-time chat, integrated with Salla, Daftra and SMSA. Private client project.",
+    tags: [
+      "React 19",
+      "TypeScript",
+      "NestJS",
+      "MySQL",
+      "Prisma",
+      "Socket.IO",
+      "MapLibre",
+    ],
+    liveUrl: "#",
+    image:
+      "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1200&q=80",
+    category: "Enterprise Software",
+    featured: false,
+  },
+  {
+    id: 39,
+    number: "39",
+    title: "ArkanCo Store App",
+    description:
+      "Arabic shopping app for ArkanCo on Android and iOS, with catalog and search, checkout, wallet, order tracking, warranties, returns, support tickets and live chat. Private client project.",
+    tags: [
+      "Expo",
+      "React Native",
+      "TypeScript",
+      "TanStack Query",
+      "Zustand",
+      "Socket.IO",
+    ],
+    liveUrl: "#",
+    image:
+      "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=1200&q=80",
+    category: "Mobile App",
+    featured: false,
+  },
+  {
+    id: 40,
+    number: "40",
+    title: "Zefaaf Support Dashboard",
+    description:
+      "Support and member dashboard for Zefaaf's VIP matchmaking service — client profiles, nominations, introductions and edit requests — built from a Figma design system with an Arabic RTL interface.",
+    tags: [
+      "React 19",
+      "Vite",
+      "TypeScript",
+      "TanStack Query",
+      "Radix UI",
+      "Tailwind CSS 4",
+    ],
+    liveUrl: "https://zefaaf-dashboard-vip.vercel.app",
+    githubUrl: "https://github.com/Mohamed-Mubarak-142000/zefaaf-dashboard-vip",
+    image:
+      "https://images.unsplash.com/photo-1553877522-43269d4ea984?w=1200&q=80",
+    category: "Admin Dashboard",
+    featured: false,
+  },
+  {
+    id: 41,
+    number: "41",
+    title: "Captain Tours Mobile App",
+    description:
+      "Customer app for the Captain Tours travel agency: browse Hajj, Umrah and leisure trips, book, and upload payment receipts, with offline-ready cached data and the same API as the website and dashboard.",
+    tags: [
+      "Expo",
+      "React Native",
+      "TypeScript",
+      "TanStack Query",
+      "React Hook Form",
+      "Zod",
+    ],
+    liveUrl: "#",
+    image:
+      "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1200&q=80",
+    category: "Mobile App",
+    featured: false,
+  },
+  {
+    id: 42,
+    number: "42",
+    title: "Nexora — AI Virtual Office",
+    description:
+      "A virtual software company staffed by AI agents: requests are planned, built, tested and reviewed by specialised agents in isolated git worktrees, with human approvals, a Telegram bot, and a live 3D office showing who is working on what.",
+    tags: [
+      "Claude Agent SDK",
+      "TypeScript",
+      "Fastify",
+      "WebSocket",
+      "React Three Fiber",
+      "SQLite",
+    ],
+    liveUrl: "#",
+    image:
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&q=80",
+    category: "AI & Automation",
+    featured: false,
+  },
+  {
+    id: 43,
+    number: "43",
+    title: "Smart Async Validator",
+    description:
+      "Headless, typed async validation library with debounce, cancellation, stale-response protection, retries, timeouts and caching, plus React hooks, adapters, accessible UI and 17 locales. In development, not yet published.",
+    tags: ["TypeScript", "React", "Monorepo", "Vitest", "Playwright", "i18n"],
+    liveUrl: "#",
+    image:
+      "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&q=80",
+    category: "Dev Tools",
     featured: false,
   },
 ];
